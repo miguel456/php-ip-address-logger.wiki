@@ -1,5 +1,7 @@
 Welcome to the php-ip-address-logger wiki!
 
+__This wiki is a work in progress. Information may lacking, and there may be typographical errors. For a complete and up-to-date guide and information reference, please refer to the project's README file.__
+
 ***
 
 Here you can find all the information related to the PHP IP Address Logger.
